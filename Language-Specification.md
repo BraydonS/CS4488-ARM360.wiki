@@ -101,8 +101,6 @@ Examples:
 
 # Commenting Code
 
-## Current:
-
 All lines of code must be semi-colon (;) terminated.
 All comments must be wrapped in the (@) symbol.
 
