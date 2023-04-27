@@ -11,7 +11,7 @@ Instructions share the memory and be loaded starting at location 0.
 
 # Registers
 
-All registers can store 1 unit of memory, that is 4 hexadecimal digits, a signed int16.
+All registers can store 1 unit of memory, that is 4 hexadecimal digits
 
 | Name        | Hex Address | Quick Address|
 | -------------- | ----------- | ------------ |
