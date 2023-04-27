@@ -1,3 +1,5 @@
+[The original spec sheet](https://github.com/CS4488DDTT/The-Drgaon-Arm-Emulator/wiki/Language-Specifications)
+
 # Language basics
 
 The language is written using the instruction sets listed below, implement some Arm style notation, and is highly simplified. 
